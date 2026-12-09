@@ -28,6 +28,6 @@
 
 1. **克隆仓库并安装依赖**：
    ```bash
-   git clone <你的后端仓库地址>
+   git clone <git@github.com:Yongjie45/my-blog-backend.git>
    cd my-blog-backend
    npm install
